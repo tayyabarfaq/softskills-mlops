@@ -1,0 +1,75 @@
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache/
+*.egg-info/
+*.egg
+
+# ------------------------
+# Virtual environment
+# ------------------------
+venv/
+env/
+.venv/
+
+# ------------------------
+# OS / Editor Files
+# ------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ------------------------
+# Logs
+# ------------------------
+*.log
+
+# ------------------------
+# Jupyter Notebook Checkpoints
+# ------------------------
+.ipynb_checkpoints/
+
+# ------------------------
+# ML & Tokenizer Model Artifacts
+# ------------------------
+# (keep only model files you want to upload)
+softskills_model/*.json
+softskills_model/*.model
+softskills_model/*.txt
+
+# Keep model weights if you want — otherwise uncomment:
+# softskills_model.pt
+# *.pt
+
+# ------------------------
+# Dataset Files
+# ------------------------
+#*.csv
+*.tsv
+*.xlsx
+
+# If you want to keep dataset, comment out the csv line above.
+
+# ------------------------
+# Uploaded / Generated Images
+# ------------------------
+*.png
+*.jpg
+*.jpeg
+
+# If you want to upload screenshots, remove the *.png line.
+
+# ------------------------
+# Environment Variables / Secrets
+# ------------------------
+.env
+*.env
+*.pt
+*.csv
+*.png
+softskills_model/
